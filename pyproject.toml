@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wheelgauge"
+version = "0.1.0"
+description = "Check installed package surfaces across a matrix of Python wheels"
+requires-python = ">=3.11"
+license = "MIT"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+wheelgauge = "wheelgauge.cli:main"
+
+[tool.setuptools]
+packages = ["wheelgauge"]
+
+[tool.setuptools.package-data]
+wheelgauge = ["py.typed"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
