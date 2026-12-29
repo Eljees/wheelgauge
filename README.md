@@ -1,5 +1,7 @@
 # WheelGauge
 
+[Release 0.1.0](https://github.com/rygraham20-cpu/wheelgauge/releases/tag/wheelgauge-v0.1.0) · [Interactive demo](https://rygraham20-cpu.github.io/wheelgauge/) · [API guide](docs/guide.md) · [Starter issue](https://github.com/rygraham20-cpu/wheelgauge/issues/1)
+
 **Catch package differences across Python builds before uploading a release.**
 
 A wheel can install successfully and still omit a command, schema, translation or type marker. WheelGauge compares the installed names that each build would provide, including files relocated from wheel data directories. It recognizes common platform-specific extension suffixes and checks console and GUI command targets. It never imports the package under inspection.
@@ -8,7 +10,16 @@ Use it in the job that collects your platform wheels. Add a reviewed inventory f
 
 ## Install and try it
 
-Download and extract the version 0.1.0 source archive. Open a terminal in the folder containing this README. Use Python 3.11 or newer. On Windows use `py` if needed. Create an environment with `python -m venv .venv`. Activate it with `source .venv/bin/activate` on macOS or Linux or `.venv\Scripts\activate.bat` in Windows Command Prompt.
+For the CLI and library alone, run these commands in a Python 3.11+ virtual environment.
+
+```sh
+python -m pip install https://github.com/rygraham20-cpu/wheelgauge/releases/download/wheelgauge-v0.1.0/wheelgauge-0.1.0-py3-none-any.whl
+wheelgauge --help
+```
+
+### Run the bundled examples
+
+Download and extract the [0.1.0 source archive](https://github.com/rygraham20-cpu/wheelgauge/releases/download/wheelgauge-v0.1.0/wheelgauge-0.1.0.tar.gz). Open a terminal in the folder containing this README. Use Python 3.11 or newer. On Windows use `py` if needed. Create an environment with `python -m venv .venv`. Activate it with `source .venv/bin/activate` on macOS or Linux or `.venv\Scripts\activate.bat` in Windows Command Prompt.
 
 ```sh
 python -m pip install .
